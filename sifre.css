@@ -1,0 +1,73 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(180deg,rgb(162, 15, 162),rgb(255, 211, 130));
+}
+div{
+    padding: 1px;
+    border-radius: 20px;
+    height: auto;
+    background-color: rgba(140, 136, 136, 0.234);
+    padding: 30px;
+    box-shadow: 1px 1px 6px rgb(49, 49, 49);
+    /* -webkit-box-reflect:below 1px linear-gradient(transparent,rgba(0, 0, 0, 0.612)) ;  */
+    
+}
+h1{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 26px;
+    color:rgb(255, 255, 255);
+    margin-bottom: 15px;
+}
+h5{
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    font-size:9px;
+    color:rgb(106, 48, 48);
+    margin-bottom: 15px;
+}
+input{
+    border-radius: 25px;
+    height:10px;
+    width: 155px;
+    text-align:start;
+    border: none;
+    padding:10px;
+    background:linear-gradient(188deg , rgba(200, 180, 214, 0.652),rgba(226, 134, 192, 0.532));
+    box-shadow: inset rgba(204, 164, 207, 0.219) 0px 1px 1px 2px;
+}
+input:focus {
+  outline: none; /* Varsayılan siyah çizgiyi kaldırır */
+}
+input[type=number]::-webkit-inner-spin-button,
+input[type=number]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+button{
+    border: none;
+    border-radius: 5px;
+    padding: 7px;
+    font-size: 12px;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    color:rgb(255, 255, 255);
+    background-color: rgba(220, 201, 61, 0.677);
+    margin-left: 45px;
+    text-shadow: 1px 1px rgb(25, 10, 18);
+    box-shadow: 1px 1px 3px rgb(91, 77, 88);
+}
+button:hover{
+   background-color: rgba(231, 199, 239, 0.795);
+   cursor:pointer; 
+   
+}
+p{
+    color:black;
+    text-align: center;
+    margin-top:10px;
+}
